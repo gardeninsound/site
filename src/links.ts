@@ -5,6 +5,8 @@
 export interface Links {
   /** the map */
   map: string;
+  /** the Manual for Public Propaganda */
+  manual: string;
   /** the Discord: a permanent invite (Discord → Invite People → Edit invite link → Expire after: Never) */
   discord: string | null;
   /**
@@ -18,6 +20,7 @@ export interface Links {
 
 export const links: Links = {
   map: 'https://gardeninsound.website',
+  manual: 'https://manual.gardeninsound.org',
   discord: 'https://discord.gg/35JBFPzWeT',
   newsletter: null,
 };
