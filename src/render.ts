@@ -76,7 +76,7 @@ export function renderDoors(links: Links): string {
       href: links.manual,
       label: 'Read',
     },
-    links.discord ? { ...club, href: links.discord, label: 'Come in' } : { ...club, soon: true },
+    links.discord ? { ...club, href: links.discord, label: 'Join' } : { ...club, soon: true },
     newsletterDoor(links.newsletter),
   ];
   return doors.map(renderDoor).join('\n    ');
