@@ -1,16 +1,16 @@
 # Garden in Sound · site
 
-The home page for Garden in Sound, in the map's colors, with three ways in:
-[the map](https://gardeninsound.website), the Gardeners Club (Discord), and the letters (newsletter).
+The home page for Garden in Sound, in the map's colors, with four ways in:
+[the map](https://gardeninsound.website), [the manual](https://manual.gardeninsound.org), the Gardeners Club (Discord), and the letters (newsletter).
 
 Live at **https://gardeninsound.org**.
 
 ## Change it
 
 - **Links:** `src/links.ts`. A link left `null` shows "soon…". Each filled-in link also gets a
-  short address for posters and QR codes: `gardeninsound.org/map`, `/discord`, `/letters`
+  short address for posters and QR codes: `gardeninsound.org/map`, `/manual`, `/discord`, `/letters`
   (redirect pages made at build time), so the real link can change without reprinting.
-- **Words:** `src/render.ts` (the three doors), `index.html`, and `about.html` (the about page).
+- **Words:** `src/render.ts` (the doors), `index.html`, and `about.html` (the about page).
 - **Look:** `src/style.css`.
 
 ```sh

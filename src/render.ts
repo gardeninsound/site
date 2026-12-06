@@ -54,7 +54,7 @@ function renderDoor(d: Door): string {
     </li>`;
 }
 
-/** The three ways in, as HTML. Words: Mike's drafts, his to rewrite. */
+/** The ways in, as HTML. Words: Mike's drafts, his to rewrite. */
 export function renderDoors(links: Links): string {
   const club = {
     name: 'The Gardeners Club',
@@ -68,6 +68,13 @@ export function renderDoors(links: Links): string {
       detail: 'A rabbit, a few streets, some lemons. See where they lead.',
       href: links.map,
       label: 'Walk',
+    },
+    {
+      name: 'The manual',
+      hint: 'Leave your mark.',
+      detail: 'Ten years of posters, signs and walls in West Seattle, and how to make your own.',
+      href: links.manual,
+      label: 'Read',
     },
     links.discord ? { ...club, href: links.discord, label: 'Come in' } : { ...club, soon: true },
     newsletterDoor(links.newsletter),
@@ -99,7 +106,10 @@ export function renderRedirect(url: string, name: string): string {
 
 /** Short addresses on gardeninsound.org (path → where it goes), from the links that exist. */
 export function shortLinks(links: Links): Record<string, { url: string; name: string }> {
-  const out: Record<string, { url: string; name: string }> = { map: { url: links.map, name: 'the map' } };
+  const out: Record<string, { url: string; name: string }> = {
+    map: { url: links.map, name: 'the map' },
+    manual: { url: links.manual, name: 'the manual' },
+  };
   if (links.discord) out.discord = { url: links.discord, name: 'the Gardeners Club' };
   if (links.newsletter && 'page' in links.newsletter) out.letters = { url: links.newsletter.page, name: 'the letters' };
   return out;

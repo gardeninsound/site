@@ -1,7 +1,7 @@
 # Garden in Sound · site — Development Guide
 
-The project's home page: one static page with three short "doors": the map, the Gardeners Club
-(Discord), the letters (newsletter). Brief and a little mysterious. It uses the map's colors
+The project's home page: one static page with four short "doors": the map, the manual, the
+Gardeners Club (Discord), the letters (newsletter). Brief and a little mysterious. It uses the map's colors
 but is deliberately calmer than the map: a still dusk gradient, one column, no game art. The
 pixel wordmark (Pixelify Sans) is the only nod to the map; everything you read is Figtree. Sibling of the map
 (`../bearisland-map`, repo `gardeninsound/map`) and follows its rules.
@@ -18,7 +18,7 @@ pixel wordmark (Pixelify Sans) is the only nod to the map; everything you read i
 - `about.html`: the about page (what the project is, Mike, why). Second build input in `vite.config.ts`.
 - `src/links.ts`: where each door points. `null` → "soon…". Only https links render
   (`safeUrl`); tests in `src/render.test.ts`. The `short-links` plugin also emits
-  `/map/`, `/discord/`, `/letters/` redirect pages (`shortLinks` + `renderRedirect`) for posters and QR codes.
+  `/map/`, `/manual/`, `/discord/`, `/letters/` redirect pages (`shortLinks` + `renderRedirect`) for posters and QR codes.
 - Live at https://gardeninsound.org (GitHub Pages behind Cloudflare; DNS and setup in README.md). `base: './'`: the build also works on previews.
 - **Words are Mike's** (`exit320-stack`): the doors in `src/render.ts`, the rest of `index.html`, and all of `about.html` (adapted from the manual).
 - **Privacy:** the page collects nothing. The newsletter form posts straight to the newsletter
